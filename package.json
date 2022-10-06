@@ -1,6 +1,6 @@
 {
   "name": "@reedsy/istanbul-instrumenter-loader",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Istanbul instrumenter loader for webpack",
   "author": "Kir Belevich (@deepsweet)",
   "main": "dist/cjs.js",
@@ -30,7 +30,7 @@
     "security": "npm audit --production",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --collectCoverageFrom='src/**/*.js' --coverage",
+    "test:coverage": "jest --collectCoverageFrom='src/**/*.js' --coverage --runInBand",
     "appveyor:test": "npm run test",
     "webpack-defaults": "webpack-defaults"
   },

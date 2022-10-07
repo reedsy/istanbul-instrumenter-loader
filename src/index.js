@@ -8,6 +8,7 @@ const schema = require('./options');
 
 
 export default function instanbulInstrumentLoader(source, sourceMap) {
+  // ------------------------- START OF HACK -------------------------
   /**
    * This is an unfortunate hack that lets us use fork-ts-checker-webpack-plugin
    * for a faster build, whilst also checking for 100% branch coverage with Istanbul.
@@ -27,8 +28,8 @@ export default function instanbulInstrumentLoader(source, sourceMap) {
     // When constructor parameters have decorated properties (eg @inject), TS adds
     // a typeof branch check, which we don't want to instrument
     source = source.replace(/(typeof \(_\w\s*=)/g, '/* istanbul ignore next */$1');
-    // ------------------------- END OF HACK -------------------------
   }
+  // ------------------------- END OF HACK -------------------------
   const options = Object.assign({ produceSourceMap: true }, loaderUtils.getOptions(this));
 
   validateOptions(schema, options, {

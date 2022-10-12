@@ -35,7 +35,7 @@ jobs:
         token: ${{ secrets.REEDSY_BOT_PERSONAL_ACCESS_TOKEN }}
     - uses: actions/setup-node@v2
       with:
-        node-version: '18.x'
+        node-version: '16.x'
         registry-url: 'https://npm.pkg.github.com'
     - name: Install
       # Skip post-install to avoid malicious scripts stealing PAT

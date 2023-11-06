@@ -9,11 +9,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-22.04
-    services:
-      mongodb:
-        image: mongo:4.4
-        ports:
-        - 27017:27017
     timeout-minutes: 10
     steps:
     - name: Checkout (push)

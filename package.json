@@ -1,6 +1,6 @@
 {
   "name": "@reedsy/istanbul-instrumenter-loader",
-  "version": "3.0.5",
+  "version": "3.0.6",
   "description": "Istanbul instrumenter loader for webpack",
   "author": "Kir Belevich (@deepsweet)",
   "main": "dist/cjs.js",
@@ -55,7 +55,7 @@
     "webpack-defaults": "^4.0.0"
   },
   "homepage": "https://github.com/webpack-contrib/istanbul-instrumenter-loader",
-  "repository": "https://github.com/webpack-contrib/istanbul-instrumenter-loader.git",
+  "repository": "https://github.com/reedsy/istanbul-instrumenter-loader.git",
   "keywords": [
     "webpack",
     "loader",
